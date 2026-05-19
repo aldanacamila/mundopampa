@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Premium – Vinos Pampa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../comun.css">
+  <link rel="stylesheet" href="producto.css">
+</head>
+<body>
+
+  <main class="container py-5">
+    <div class="row g-5">
+      <div class="col-md-6 text-center">
+        <img src="../../img/vinos_box_premium.png" class="img-fluid producto-ficha-img" alt="Vino Cincuenta + 1">
+      </div>
+
+      <div class="col-md-6">
+        <h2 class="fw-bold">Box Premium</h2>
+        <p class="fs-4">$ 40.000</p>
+
+        <div class="my-4">
+          <button id="agregarCarritoBtn" class="btn btn-light w-100 rounded-pill" type="button">
+            Agregar al carrito
+          </button>
+        </div>
+
+        <p class="text-secondary">
+          El box se arma a medida. <br>
+          Podés elegir con que vino lo deseas y combinar dos botellas o una botella + copa. <br>
+          (los precios varian dependiendo la elección que hagas).<br>
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-5">
+      <h5 class="text-center mb-4">También te puede gustar</h5>
+      <div class="d-flex justify-content-center gap-3 flex-wrap relacionados-wrap">
+        <a href="vino_bianca.html">
+          <img src="../../img/vino_bianca.png" class="rounded relacionado-thumb" alt="Bianca">
+        </a>
+        <a href="vino_maxima.html">
+          <img src="../../img/vino_maxima.png" class="rounded relacionado-thumb" alt="Máxima">
+        </a>
+        <a href="vino_orgullo.html">
+          <img src="../../img/vino_orgullo.png" class="rounded relacionado-thumb" alt="Orgullo">
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../navbar-footer.js" defer></script>
+  <script>
+    document.getElementById("agregarCarritoBtn").addEventListener("click", () => {
+      agregarAlCarrito({
+        nombre: "Box Premium",
+        imagen: "img/vinos_box_premium.png",
+        precio: 40000,
+        cantidad: 1
+      });
+    });
+  </script>
+</body>
+</html>

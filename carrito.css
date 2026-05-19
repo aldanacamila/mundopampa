@@ -1,0 +1,144 @@
+/* Complementos del carrito; tipografía y fondo en comun.css */
+
+.producto-carrito {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--color-borde);
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.producto-carrito img {
+  width: 90px;
+  border-radius: 12px;
+}
+
+.descripcion {
+  flex-grow: 1;
+}
+
+.descripcion strong {
+  font-family: var(--fuente-titulos);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--color-texto);
+}
+
+.contador {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contador button {
+  background: var(--color-fondo-suave);
+  color: var(--color-texto);
+  font-family: var(--fuente-cuerpo);
+  font-weight: 600;
+  border: 1px solid var(--color-borde);
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+}
+
+.contador button:hover {
+  background: var(--color-footer);
+}
+
+.precio-total {
+  background: var(--color-fondo-suave);
+  color: var(--color-texto);
+  font-family: var(--fuente-cuerpo);
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--color-borde);
+}
+
+.total-general {
+  text-align: right;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-borde);
+}
+
+.total-general h4 {
+  font-family: var(--fuente-titulos);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-texto);
+}
+
+.btn-success {
+  font-family: var(--fuente-cuerpo);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.carrito-acciones {
+  gap: 0.75rem;
+}
+
+@media (max-width: 575.98px) {
+  .producto-carrito {
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    grid-template-areas:
+      "imagen info"
+      "contador precio";
+    align-items: start;
+    gap: 0.75rem 1rem;
+    padding: 1.25rem 0;
+  }
+
+  .producto-carrito img {
+    grid-area: imagen;
+    width: 72px;
+  }
+
+  .producto-carrito .descripcion {
+    grid-area: info;
+    min-width: 0;
+  }
+
+  .producto-carrito .descripcion strong {
+    font-size: 1rem;
+    word-break: break-word;
+  }
+
+  .producto-carrito .contador {
+    grid-area: contador;
+    justify-self: start;
+  }
+
+  .producto-carrito .precio-total {
+    grid-area: precio;
+    justify-self: end;
+    align-self: center;
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+
+  .contador button {
+    width: 40px;
+    height: 40px;
+  }
+
+  .total-general {
+    text-align: center;
+  }
+
+  .total-general h4 {
+    font-size: 1.25rem;
+  }
+
+  .carrito-acciones {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .carrito-acciones .btn-success {
+    width: 100%;
+  }
+}

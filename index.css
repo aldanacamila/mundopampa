@@ -1,0 +1,121 @@
+/* Complementos del index; tipografía y fondo en comun.css */
+
+.swiper-slide img {
+  border-radius: 5px;
+  transition: transform 0.3s ease;
+}
+
+.swiper-slide img:hover {
+  transform: scale(1.02);
+}
+
+.hero-img {
+  width: 100%;
+  max-height: 60vh;
+  object-fit: cover;
+  display: block;
+  margin: auto;
+  border-radius: 8px;
+}
+
+.mySwiperHero {
+  padding: 0 0.5rem;
+}
+
+.mySwiperVinos {
+  padding: 1rem 0 2rem;
+}
+
+.mySwiperVinos .swiper-slide {
+  padding: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.mySwiperVinos .swiper-slide:hover {
+  transform: scale(1.02);
+}
+
+.vino-thumb {
+  max-height: 280px;
+  object-fit: contain;
+}
+
+.marca-link {
+  display: block;
+  color: var(--color-texto);
+  text-decoration: none;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.marca-link:hover {
+  color: var(--color-texto);
+  text-decoration: none;
+  transform: scale(1.03);
+}
+
+.marca-link--soon {
+  opacity: 0.75;
+  cursor: default;
+}
+
+.marca-logo {
+  max-height: 100px;
+  object-fit: contain;
+}
+
+.product-card p {
+  color: var(--color-texto);
+}
+
+.product-card a {
+  display: block;
+}
+
+.product-card img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+}
+
+/* Hero */
+.mySwiperHero .swiper-slide img {
+  max-height: 45vh;
+  object-fit: cover;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .mySwiperHero .swiper-slide img {
+    max-height: 60vh;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .mySwiperHero {
+    margin-bottom: 2rem !important;
+    padding: 0 0.25rem;
+  }
+
+  .mySwiperVinos {
+    padding: 0.5rem 0 1.5rem;
+    overflow: hidden;
+  }
+
+  .vino-thumb {
+    max-height: 180px;
+  }
+
+  .marca-logo {
+    max-height: 72px;
+  }
+
+  .marca-link p {
+    font-size: 0.8rem;
+  }
+
+  .swiper-slide .btn-sm {
+    font-size: 0.75rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}

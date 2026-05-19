@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carrito – Mundo Pampa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="comun.css">
+  <link rel="stylesheet" href="carrito.css">
+</head>
+<body>
+
+  <main class="container site-main my-4 my-md-5">
+    <h2 class="mb-4">Tu carrito</h2>
+    <div id="carrito-contenido"></div>
+    <div class="d-flex justify-content-end mt-4 carrito-acciones">
+      <button class="btn btn-success px-4 py-2 w-100 w-md-auto" type="button" onclick="enviarPedidoWhatsApp()">
+        <i class="bi bi-whatsapp me-2"></i>Enviar pedido por WhatsApp
+      </button>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="navbar-footer.js" defer></script>
+  <script src="carrito.js"></script>
+</body>
+</html>
